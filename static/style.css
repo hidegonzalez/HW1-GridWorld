@@ -1,0 +1,152 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+    color: #ffd700;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+.controls input {
+    padding: 8px;
+    margin: 0 5px;
+    border-radius: 4px;
+    border: 1px solid #555;
+    background: #333;
+    color: white;
+}
+
+.controls button {
+    padding: 8px 15px;
+    margin: 0 5px;
+    border-radius: 4px;
+    border: none;
+    background: #444;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.controls button:hover:not(:disabled) {
+    background: #666;
+}
+
+.controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.controls button.primary-btn {
+    background: #2196F3;
+    font-weight: bold;
+}
+
+.controls button.primary-btn:hover:not(:disabled) {
+    background: #42a5f5;
+}
+
+#status-msg {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+#grid-container {
+    display: inline-grid;
+    gap: 3px;
+    background-color: #444;
+    border: 3px solid #666;
+    border-radius: 6px;
+    padding: 3px;
+    margin-top: 20px;
+}
+
+#results-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.result-box h2 {
+    color: #4CAF50;
+    font-size: 20px;
+}
+
+.result-grid {
+    display: inline-grid;
+    gap: 3px;
+    background-color: #444;
+    border: 3px solid #666;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+.cell {
+    width: 65px;
+    height: 65px;
+    background-color: #2a2a2a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    font-size: 14px;
+    color: #ccc;
+    transition: transform 0.1s;
+}
+
+.cell:hover {
+    transform: scale(1.05);
+    background-color: #3a3a3a;
+}
+
+.cell.start {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.cell.end {
+    background-color: #F44336;
+    color: white;
+}
+
+.cell.obstacle {
+    background-color: #555;
+    color: #333;
+    cursor: not-allowed;
+}
+
+.cell.optimal-path {
+    background-color: #388E3C;
+    color: white;
+}
+
+.cell .policy {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.cell .value {
+    font-size: 13px;
+    margin-top: 2px;
+}
